@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.duel_counter_pro",
+    "sha256_cert_fingerprints": ["43:59:A6:A6:9B:E3:39:B4:DC:22:B5:CD:C8:37:5A:27:56:01:01:37:E6:C0:9B:B2:6A:60:EB:A2:58:AE:17:A2"]
+  }
+}]
